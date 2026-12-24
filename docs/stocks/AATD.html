@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AATD — Andy&#39;s QIP</title>
+  <meta name="description" content="투자자가 스스로 판단할 수 있도록 정보를 제공하는 정량 분석 리포트">
+  <link rel="stylesheet" href="../static/style.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" href="../static/icons/icon-192.png" type="image/png">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" href="../static/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="QIP">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head>
+<body data-root="..">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="../index.html">Andy's <span>QIP</span></a>
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../stocks/index.html" class="active" aria-current="page">주식 분석</a>
+      <a href="../holdings/index.html">보유 판단</a>
+      <a href="../sectors/index.html">섹터·산업</a>
+    </nav>
+    <div class="search-box" data-root="..">
+      <input type="search" id="stock-search" placeholder="종목명·티커 검색"
+             autocomplete="off" aria-label="종목 검색">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+<div class="install-cta" hidden>
+  <button type="button" class="install-button" aria-expanded="false" aria-controls="install-guide">
+    앱 설치
+  </button>
+  <div class="install-guide" id="install-guide" role="dialog" aria-label="앱 설치 안내" hidden>
+    <p class="install-guide-title">홈 화면에 추가하기</p>
+    <ol class="install-guide-steps">
+      <li>아래쪽 <strong>공유</strong> 버튼을 누릅니다.</li>
+      <li>목록에서 <strong>홈 화면에 추가</strong>를 고릅니다.</li>
+      <li>오른쪽 위 <strong>추가</strong>를 누르면 끝납니다.</li>
+    </ol>
+    <button type="button" class="install-guide-close">닫기</button>
+  </div>
+</div>    <a class="admin-corner-link" href="../admin/index.html" aria-label="관리자 로그인" title="관리자 로그인">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="5" y="11" width="14" height="9" rx="2"></rect>
+        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+      </svg>
+    </a>
+  </div>
+</header><main class="container">
+<div class="detail-head">
+  <div class="detail-badges">
+    <span class="badge accent">NASDAQ</span>
+<span class="badge">Healthcare</span><span class="badge">Biotechnology</span><span class="badge">United States</span>  </div>
+  <h1>AATD <span class="detail-ticker">AATD</span></h1>
+  <div class="detail-price">
+    <span class="price">$14.05</span>
+    <span class="cap">시가총액 $155.1M</span>
+  </div>
+</div>
+
+<section class="page-section score-block">
+  <div class="section-head">
+    <h2>점수 종합</h2>
+    <span class="section-sub">점수와 함께 같은 시장·섹터 안에서의 위치를 봅니다</span>
+  </div>
+
+  <div class="score-headline">
+    <div class="score-headline-top">
+      <span class="score-headline-name">QIP4 정량 규칙</span>
+      <span class="score-tier tier-mid">평균 이상</span>
+    </div>
+
+    <div class="score-headline-value">
+      48.6<span class="score-headline-max"> / 100</span>
+    </div>
+    <div class="score-meter">
+      <div class="meter-track">
+        <div class="meter-fill" style="width: 48.62916137170847%"></div>
+      </div>
+    </div>
+    <ul class="score-rank-list">
+      <li>
+        <span class="score-rank-pop">NASDAQ 내</span>
+        <strong class="score-rank-top">상위 48.4%</strong>
+        <span class="score-rank-count">3,264개 중 1,581위</span>
+      </li>
+      <li>
+        <span class="score-rank-pop">Healthcare 섹터 내</span>
+        <strong class="score-rank-top">상위 37.4%</strong>
+        <span class="score-rank-count">856개 중 320위</span>
+      </li>
+    </ul>
+    <div class="holding-position">
+      <span class="score-rank-pop">보유 판단</span>
+      <span class="score-tier tier-low">데이터 신뢰도 미달</span>
+      <strong>생존 종목 1,239개 중 927등과 928등 사이</strong>
+      <p class="gate-note">탈락 종목은 순위에 들지 않고, 점수로 치면 어디쯤인지만 보여준다. NASDAQ 보유 판단 구간은 생존 종목 상위 20%인 248등까지다.
+        <a href="../holdings/index.html">보유 판단 목록 보기</a></p>
+    </div>
+  </div>
+
+  <details class="reveal-block score-detail">
+    <summary>
+      <span class="reveal-title">점수 자세히 보기 — 세 체계 비교</span>
+      <span class="reveal-hint">클릭하여 펼치기</span>
+    </summary>
+    <div class="reveal-body">
+      <p class="gate-note">구간 칩은 시장 전체 종목 중 위치다 — &#39;최상위&#39;는 시장 상위 10% 안이라는 뜻이다. QIP3·기존 종합은 이 컷으로 선별하지만, QIP4는 탈락 종목을 뺀 생존 종목 중 상위 10%를 선별하므로 QIP4의 선별·보유 여부는 위 &#39;보유 판단&#39;을 본다.</p>
+      <div class="table-scroll">
+        <table class="fin-table score-table">
+          <thead>
+            <tr>
+              <th>체계</th><th>종합 점수</th><th>시장 내</th><th>섹터 내</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>QIP4 정량 규칙</td>
+              <td>48.6</td>
+              <td>
+                상위 48.4%
+                <span class="score-tier tier-mid">평균 이상</span>
+                <small class="score-rank-count">3,264개 중 1,581위</small>
+              </td>
+              <td>
+                상위 37.4%
+                <span class="score-tier tier-mid">평균 이상</span>
+                <small class="score-rank-count">856개 중 320위</small>
+              </td>
+            </tr>
+            <tr>
+              <td>QIP3 5요인</td>
+              <td>52.8</td>
+              <td>
+                상위 7.1%
+                <span class="score-tier tier-top">최상위</span>
+                <small class="score-rank-count">3,264개 중 233위</small>
+              </td>
+              <td>
+                상위 3.7%
+                <span class="score-tier tier-top">최상위</span>
+                <small class="score-rank-count">856개 중 32위</small>
+              </td>
+            </tr>
+            <tr>
+              <td>기존 종합</td>
+              <td>62.8</td>
+              <td>
+                상위 5.2%
+                <span class="score-tier tier-top">최상위</span>
+                <small class="score-rank-count">3,264개 중 169위</small>
+              </td>
+              <td>
+                상위 2.0%
+                <span class="score-tier tier-top">최상위</span>
+                <small class="score-rank-count">856개 중 17위</small>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="score-axes">
+        <h4>QIP4 정량 규칙 — 축별 점수</h4>
+        <p class="gate-note">안정성 관문을 통과한 종목만 가치·성장으로 채점한다. 모멘텀은 선정이 아니라 집행률에만 관여한다.</p>
+        <dl class="metric-table">
+          <div class="metric-row">
+            <dt>가치</dt>
+            <dd>51.4</dd>
+          </div>
+          <div class="metric-row">
+            <dt>성장성</dt>
+            <dd>45.9</dd>
+          </div>
+          <div class="metric-row">
+            <dt>모멘텀</dt>
+            <dd>64.8</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="score-axes">
+        <h4>QIP3 5요인 — 축별 점수</h4>
+        <p class="gate-note">안정성 하위 20%를 제외하고 가치성·성장성·모멘텀·재무건전성을 종합한다. 관문이 아니라 분위수 컷을 쓴다.</p>
+        <dl class="metric-table">
+          <div class="metric-row">
+            <dt>가치성</dt>
+            <dd>49.0</dd>
+          </div>
+          <div class="metric-row">
+            <dt>성장성</dt>
+            <dd>30.7</dd>
+          </div>
+          <div class="metric-row">
+            <dt>모멘텀</dt>
+            <dd>81.9</dd>
+          </div>
+          <div class="metric-row">
+            <dt>재무건전성</dt>
+            <dd>50.0</dd>
+          </div>
+          <div class="metric-row">
+            <dt>안정성</dt>
+            <dd>53.8</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="score-axes">
+        <h4>기존 종합 — 축별 점수</h4>
+        <p class="gate-note">이 프로그램의 첫 점수 체계. 전 팩터를 퍼센타일·스탠다드 두 계열로 채점해 평균한 값이다.</p>
+        <dl class="metric-table">
+          <div class="metric-row">
+            <dt>가치</dt>
+            <dd>51.3</dd>
+          </div>
+          <div class="metric-row">
+            <dt>모멘텀</dt>
+            <dd>82.3</dd>
+          </div>
+          <div class="metric-row">
+            <dt>펀더멘털</dt>
+            <dd>29.2</dd>
+          </div>
+          <div class="metric-row">
+            <dt>이익 품질</dt>
+            <dd>200.0</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </details>
+</section>
+
+<section class="page-section gate-block">
+  <div class="section-head">
+    <h2>QIP4 평가기준</h2>
+    <span class="gate-verdict gate-pass">
+      통과
+    </span>
+    <span class="section-sub">항목을 누르면 기준과 뜻이 펼쳐집니다</span>
+  </div>
+
+
+
+  <div class="gate-criteria-group">
+    <h3>안정성 관문</h3>
+    <div class="gate-criteria">
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">S1 · 영업활동현금흐름</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">최근 3년 중 영업활동현금흐름이 음수인 해가 2년 이상이면 탈락</p>
+          <p class="gate-item-desc">장사를 해서 실제로 현금이 들어오는지 묻는 가장 기본적인 조건이다. 이익은 회계 처리로 만들 수 있지만 현금은 그렇지 않다. 영업에서 현금이 계속 빠져나가는 회사는 성장 중이더라도 외부 자금에 생존을 의존한다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">S2 · 현금전환율</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">3년 누적 영업활동현금흐름 ÷ 3년 누적 순이익이 0.7 미만이면 탈락</p>
+          <p class="gate-item-desc">장부에 적힌 이익이 실제 현금으로 얼마나 들어왔는지 보는 비율이다. 1에 가까울수록 이익과 현금이 일치한다. 낮다면 매출채권·재고에 이익이 묶여 있거나 이익 자체가 부풀려졌을 가능성을 의심해야 한다. 단년도는 운전자본 사정으로 흔들리므로 3년 누적으로 본다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">S3 · 이자보상배율</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">이자보상배율이 1 미만인 해가 2년 연속이면 탈락</p>
+          <p class="gate-item-desc">영업이익으로 이자비용을 감당하는지 본다. 1 미만은 번 돈으로 이자도 못 낸다는 뜻이라, 빚으로 빚을 갚는 구간에 들어섰다는 신호다. 한 해는 업황 탓일 수 있어 2년 연속일 때만 탈락시킨다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">상환연수</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">순부채 ÷ 영업활동현금흐름이 5년을 넘으면 탈락 (유틸리티·리츠·인프라는 8년)</p>
+          <p class="gate-item-desc">지금 버는 속도로 순부채를 모두 갚는 데 몇 년이 걸리는지를 뜻한다. 길수록 금리 상승이나 업황 둔화 한 번에 재무가 흔들린다. 규제요금·장기계약으로 현금흐름이 예측 가능한 업종은 부채를 오래 끌고 가는 것이 정상이라 완화된 기준을 쓴다.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="gate-criteria-group">
+    <h3>자산 품질 경고</h3>
+    <div class="gate-criteria">
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">실질 자기자본</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">(자기자본 − 영업권 − 이연법인세자산) ÷ 자기자본이 75% 미만이면 경고</p>
+          <p class="gate-item-desc">영업권과 이연법인세자산은 팔아서 현금이 되는 자산이 아니다. 장부상 자본이 두꺼워 보여도 이런 항목이 큰 비중이면 실제로 손실을 흡수할 수 있는 자본은 그만큼 얇다. PBR이 낮아 보이는 착시의 흔한 원인이다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">영업권 비중</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">영업권 ÷ 총자산이 20%를 넘으면 경고</p>
+          <p class="gate-item-desc">영업권은 인수할 때 순자산보다 더 얹어준 금액이다. 비중이 크다는 것은 자산의 상당 부분이 과거 인수가 성공한다는 가정 위에 서 있다는 뜻이고, 가정이 깨지면 손상차손으로 한 번에 사라진다.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="gate-criteria-group">
+    <h3>효율성 감사</h3>
+<p class="gate-note">경보는 탈락 사유가 아니라 점수를 깎는 요소다. 3개 이상이면 승수가 0이 되어 사실상 탈락한다.</p>    <div class="gate-criteria">
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">재고</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">재고 증가율이 매출 증가율을 넘으면 경보 (선수금이 함께 늘면 해제)</p>
+          <p class="gate-item-desc">팔리는 속도보다 쌓이는 속도가 빠르다는 뜻이라, 수요가 꺾였거나 유통망에 물건을 밀어넣어 매출을 만든 것일 수 있다. 다만 선수금이 함께 늘고 있다면 주문을 받아놓고 미리 확보한 재고이므로 경보를 해제한다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">매출채권</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">매출채권 증가율이 매출 증가율을 넘으면 경보</p>
+          <p class="gate-item-desc">매출은 잡혔는데 돈은 아직 못 받은 몫이 커지고 있다는 뜻이다. 무리한 외상 조건으로 매출을 늘렸거나 거래처 사정이 나빠지는 신호일 수 있다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">발생액</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">발생액 비율이 같은 업종 상위 10%에 들면 경보</p>
+          <p class="gate-item-desc">발생액은 순이익에서 영업활동현금흐름을 뺀 값, 즉 현금이 뒷받침하지 않는 이익이다. 회계 관행은 업종마다 다르므로 절대값이 아니라 같은 업종 안에서의 상대 위치로 판단한다.</p>
+        </div>
+      </details>
+      <details class="gate-item">
+        <summary>
+          <span class="gate-item-name">현금전환주기</span>
+          <span class="gate-chip gate-status-unknown">판정 불가</span>
+        </summary>
+        <div class="gate-item-body">
+          <p class="gate-item-rule">현금전환주기(재고+매출채권−매입채무 회전일)가 연속으로 길어지면 경보</p>
+          <p class="gate-item-desc">재고를 사서 팔고 대금을 회수하기까지 현금이 묶여 있는 기간이다. 계속 길어진다면 같은 매출을 내는 데 더 많은 운전자본이 필요해진다는 뜻이고, 그만큼 성장이 현금을 잡아먹는다.</p>
+        </div>
+      </details>
+    </div>
+    <p class="gate-note">
+      경보 0개 → 점수 승수 1.0    </p>
+  </div>
+
+  <p class="gate-note">
+    모멘텀이 정한 집행률 <strong>60%</strong>
+    — 무엇을 살지가 아니라 얼마나 살지에만 관여하는 값이다.
+  </p>
+</section>
+
+<section class="page-section">
+  <div class="section-head">
+    <h2>가격</h2>
+  </div>
+  <div class="price-chart" data-chart="price" data-market="NASDAQ">
+    <div class="range-tabs" role="tablist">
+      <button type="button" class="range-tab" data-range="1">1개월</button>
+      <button type="button" class="range-tab" data-range="3">3개월</button>
+      <button type="button" class="range-tab" data-range="6">6개월</button>
+      <button type="button" class="range-tab active" data-range="12">1년</button>
+      <button type="button" class="range-tab" data-range="60">5년</button>
+    </div>
+    <div class="chart-canvas"></div>
+  </div>
+</section>
+
+<section class="page-section">
+  <div class="section-head">
+    <h2>기존 종합 점수</h2>
+    <span class="section-sub">이 프로그램의 첫 점수 체계 — QIP4·QIP3와는 다른 기준입니다</span>
+  </div>
+  <div class="headline-scores">
+<div class="score-tile">
+  <div class="tile-label">종합 점수</div>
+  <div class="tile-value">62.8<span class="tile-max"> / 100</span></div>
+  <div class="score-meter">
+    <div class="meter-track">
+      <div class="meter-fill" style="width: 62.754839527651185%"></div>
+    </div>
+  </div>
+</div><div class="score-tile">
+  <div class="tile-label">가치 점수</div>
+  <div class="tile-value">51.3<span class="tile-max"> / 100</span></div>
+  <div class="score-meter">
+    <div class="meter-track">
+      <div class="meter-fill" style="width: 51.28349574771768%"></div>
+    </div>
+  </div>
+</div><div class="score-tile">
+  <div class="tile-label">모멘텀 점수</div>
+  <div class="tile-value">82.3<span class="tile-max"> / 100</span></div>
+  <div class="score-meter">
+    <div class="meter-track">
+      <div class="meter-fill" style="width: 82.2871275853758%"></div>
+    </div>
+  </div>
+</div><div class="score-tile">
+  <div class="tile-label">펀더멘털 점수</div>
+  <div class="tile-value">29.2<span class="tile-max"> / 100</span></div>
+  <div class="score-meter">
+    <div class="meter-track">
+      <div class="meter-fill" style="width: 29.243383826827%"></div>
+    </div>
+  </div>
+</div>  </div>
+</section>
+
+
+
+
+<section class="page-section">
+  <div class="section-head">
+    <h2>상세 지표</h2>
+    <span class="section-sub">값이 없는 지표는 — 로 표시됩니다</span>
+    <span class="section-sub">종합 점수의 체계별 비교는 위 &ldquo;점수 종합&rdquo;에서 볼 수 있습니다</span>
+  </div>
+<div class="metric-section">
+  <h3>밸류에이션</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>PER (주가수익비율)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>PBR (주가순자산비율)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>PSR (주가매출비율)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>PCR (주가현금흐름비율)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>EV/매출</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>EV/EBITDA</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>PEGR (PER/성장률)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>PFCR (주가잉여현금흐름비율)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>NCAV/시가총액</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>EPS (주당순이익)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>FCF 수익률</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>EV/EBIT</dt>
+      <dd>—</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>수익성</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>ROE (자기자본이익률)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>ROA (총자산이익률)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>ROC (투하자본이익률)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>GP/A (매출총이익/총자산)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출총이익률</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>영업이익률</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>순이익률</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>자산회전율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>재고자산회전율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출채권회전율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>유효법인세율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출액</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>순이익</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>영업현금흐름</dt>
+      <dd>—</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>성장성</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>EPS 성장률</dt>
+      <dd>0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출 성장률</dt>
+      <dd>0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출 5년 오름세</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>영업이익 5년 오름세</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>성장 자기조달률</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>자본집약도</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>매출 CAGR</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>성장 연속성 판정 기준</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>성장 중 마진 방향</dt>
+      <dd>—</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>재무 건전성</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>부채비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>순부채비율 (순부채/자본)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>부채 증가율 (1년)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>유동비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>당좌비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>현금비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>이자보상배율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>설비투자/매출 비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>현금흐름/부채 비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>재무 레버리지 (자산/자본)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>감가상각/설비투자 비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>발생액 비율 (이익 품질)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>누적 현금전환율 (3년)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>상환연수</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>실질 자기자본 비율</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>영업권 비중</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>자기자본비율 (자본÷자산)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>최근 3년 순손실 연수</dt>
+      <dd>—</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>주주환원·지분</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>배당수익률</dt>
+      <dd>0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>자사주 매입수익률</dt>
+      <dd>-0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>배당성향 (배당/이익)</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>자사주 매입/이익</dt>
+      <dd>—</dd>
+    </div>
+    <div class="metric-row">
+      <dt>내부자 지분율</dt>
+      <dd>0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>기관 지분율</dt>
+      <dd>0.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>내부자 순매수 비율</dt>
+      <dd>0.0%</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>수급·모멘텀</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>3개월 수익률</dt>
+      <dd>15.7%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>6개월 수익률</dt>
+      <dd>20.2%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>1년 수익률</dt>
+      <dd>154.2%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>12-1 모멘텀 (최근 1개월 제외)</dt>
+      <dd>109.1%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>거래대금/시총 (10일)</dt>
+      <dd>1.7%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>거래대금/시총 (3개월)</dt>
+      <dd>0.3%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>거래대금/시총 (1년)</dt>
+      <dd>0.2%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>단기 과열도 (10일/3개월)</dt>
+      <dd>5.49배</dd>
+    </div>
+    <div class="metric-row">
+      <dt>중기 과열도 (3개월/1년)</dt>
+      <dd>1.53배</dd>
+    </div>
+    <div class="metric-row">
+      <dt>변동성 (3개월)</dt>
+      <dd>2.0%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>변동성 (1년)</dt>
+      <dd>2.2%</dd>
+    </div>
+    <div class="metric-row">
+      <dt>이익 모멘텀 (3개월 컨센서스 변화율)</dt>
+      <dd>—</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>기술적 신호</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>MACD 신호</dt>
+      <dd>상승 흐름</dd>
+    </div>
+    <div class="metric-row">
+      <dt>RSI 신호</dt>
+      <dd>상승 흐름</dd>
+    </div>
+    <div class="metric-row">
+      <dt>RSI 상태</dt>
+      <dd>과열</dd>
+    </div>
+    <div class="metric-row">
+      <dt>5일 이동평균선</dt>
+      <dd>상회</dd>
+    </div>
+    <div class="metric-row">
+      <dt>20일 이동평균선</dt>
+      <dd>상회</dd>
+    </div>
+    <div class="metric-row">
+      <dt>60일 이동평균선</dt>
+      <dd>상회</dd>
+    </div>
+    <div class="metric-row">
+      <dt>120일 이동평균선</dt>
+      <dd>상회</dd>
+    </div>
+    <div class="metric-row">
+      <dt>200일 이동평균선</dt>
+      <dd>상회</dd>
+    </div>
+  </dl>
+</div><div class="metric-section">
+  <h3>종합 점수</h3>
+  <dl class="metric-table">
+    <div class="metric-row">
+      <dt>종합 점수 (퍼센타일 계열)</dt>
+      <dd>64.6</dd>
+    </div>
+    <div class="metric-row">
+      <dt>종합 점수 (스탠다드 계열)</dt>
+      <dd>60.9</dd>
+    </div>
+    <div class="metric-row">
+      <dt>종합 점수 (섹터 내)</dt>
+      <dd>60.1</dd>
+    </div>
+    <div class="metric-row">
+      <dt>종합 점수 (산업 내)</dt>
+      <dd>62.4</dd>
+    </div>
+    <div class="metric-row">
+      <dt>이익 품질 점수</dt>
+      <dd>200.0</dd>
+    </div>
+    <div class="metric-row">
+      <dt>퀀트 점수</dt>
+      <dd>50.0</dd>
+    </div>
+    <div class="metric-row">
+      <dt>기본 가치 점수 (VC1)</dt>
+      <dd>50.0</dd>
+    </div>
+    <div class="metric-row">
+      <dt>데이터 신뢰도</dt>
+      <dd>5.6</dd>
+    </div>
+    <div class="metric-row">
+      <dt>가치 리스크</dt>
+      <dd>없음</dd>
+    </div>
+    <div class="metric-row">
+      <dt>성장 리스크</dt>
+      <dd>있음</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 종합 점수</dt>
+      <dd>52.8</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 종합 점수 (섹터 내)</dt>
+      <dd>50.6</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 가치성</dt>
+      <dd>49.0</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 성장성</dt>
+      <dd>30.7</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 모멘텀</dt>
+      <dd>81.9</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 재무건전성</dt>
+      <dd>50.0</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 안정성</dt>
+      <dd>53.8</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP3 안정성 필터 (시장·섹터)</dt>
+      <dd>56.2</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 종합 점수</dt>
+      <dd>48.6</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 종합 점수 (섹터 내)</dt>
+      <dd>49.2</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 가치</dt>
+      <dd>51.4</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 성장성</dt>
+      <dd>45.9</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 모멘텀 (집행률 산정용)</dt>
+      <dd>64.8</dd>
+    </div>
+    <div class="metric-row">
+      <dt>QIP4 섹터군</dt>
+      <dd>무형자산형</dd>
+    </div>
+    <div class="metric-row">
+      <dt>밸류 트랩 승수</dt>
+      <dd>1.00</dd>
+    </div>
+  </dl>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>본 사이트의 모든 정보는 투자 판단을 돕기 위한 자료이며, 매수·매도를 권유하지 않습니다.</p>
+    <p class="footer-meta">데이터 기준일: 2026-12-24</p>
+    <p class="footer-meta"><a href="../admin/index.html">관리자</a></p>
+  </div>
+</footer>
+<script src="../static/search.js" defer></script>
+<script src="../static/sw-register.js" defer></script>
+<script src="../static/install.js" defer></script>
+<script type="application/json" id="chart-data">{"annual": [], "prices": {"c": [65.89286041259766, 62.609779357910156, 62.97970199584961, 62.19361114501953, 60.11278533935547, 61.13008117675781, 57.61579132080078, 55.48872375488281, 54.887596130371094, 53.7778205871582, 52.20564270019531, 49.893611907958984, 48.830074310302734, 52.20564270019531, 52.25188064575195, 46.65677261352539, 46.286842346191406, 49.29248046875, 51.00338363647461, 55.812408447265625, 53.824066162109375, 52.991729736328125, 45.7781982421875, 46.240604400634766, 41.847747802734375, 43.23496627807617, 45.362030029296875, 46.240604400634766, 45.7781982421875, 42.078948974609375, 39.720680236816406, 44.02105712890625, 42.911277770996094, 44.06729507446289, 46.055641174316406, 44.714664459228516, 49.107521057128906, 50.818424224853516, 50.95714569091797, 48.64511489868164, 52.29812240600586, 44.3909797668457, 40.321807861328125, 39.53571701049805, 42.17143249511719, 41.98646926879883, 42.4951171875, 41.43157958984375, 43.09624481201172, 44.483463287353516, 43.41992950439453, 42.63383865356445, 35.69774627685547, 33.524436950683594, 30.333837509155273, 28.530452728271484, 27.651880264282227, 25.43233299255371, 22.0567684173584, 25.01616668701172, 20.484586715698242, 18.49624252319336, 20.993234634399414, 17.895112991333008, 19.374813079833984, 19.883459091186523, 19.606016159057617, 19.189849853515625, 20.6695499420166, 20.114662170410156, 19.467294692993164, 19.421052932739258, 18.866167068481445, 19.467294692993164, 19.83721923828125, 19.32857322692871, 17.941354751586914, 16.461654663085938, 16.50789451599121, 16.646617889404297, 16.78533935546875, 17.29398536682129, 17.155263900756836, 17.848873138427734, 17.6176700592041, 17.80263328552246, 15.768046379089355, 14.704512596130371, 13.872180938720703, 14.427067756652832, 15.2593994140625, 14.981955528259277, 14.195865631103516, 13.317294120788574, 13.687219619750977, 13.77970027923584, 15.444361686706543, 15.30564022064209, 16.461654663085938, 15.768046379089355, 16.831579208374023, 16.87782096862793, 17.29398536682129, 18.172557830810547, 17.6176700592041, 16.60037612915039, 15.999249458312988, 16.739097595214844, 15.721805572509766, 15.583083152770996, 14.796993255615234, 14.473309516906738, 14.796993255615234, 14.935715675354004, 14.195865631103516, 14.843234062194824, 16.60037612915039, 17.432706832885742, 15.814286231994629, 16.045490264892578, 19.744739532470703, 20.34586524963379, 17.109024047851562, 15.67556381225586, 15.953008651733398, 16.276691436767578, 15.67556381225586, 16.045490264892578, 15.074437141418457, 14.427067756652832, 14.473309516906738, 14.704512596130371, 14.704512596130371, 14.103384017944336, 13.409774780273438, 13.548497200012207, 13.964662551879883, 13.964662551879883, 14.057143211364746, 14.057143211364746, 14.010903358459473, 14.103384017944336, 14.010903358459473, 14.010903358459473, 13.964662551879883, 13.825940132141113, 13.502256393432617, 13.872180938720703, 14.473309516906738, 13.502256393432617, 13.502256393432617, 13.77970027923584, 13.456016540527344, 13.825940132141113, 14.658270835876465, 15.351880073547363, 16.18421173095703, 16.554136276245117, 17.109024047851562, 16.50789451599121, 14.981955528259277, 13.91842269897461, 13.825940132141113, 12.438721656799316, 12.531204223632812, 11.883834838867188, 10.866541862487793, 11.837594985961914, 12.30000114440918, 11.652631759643555, 12.623684883117676, 12.716166496276855, 12.438721656799316, 12.484963417053223, 11.745113372802734, 13.086091041564941, 13.178571701049805, 14.334587097167969, 15.629323959350586, 13.64097785949707, 11.375188827514648, 11.606391906738281, 11.698872566223145, 11.560151100158691, 11.652631759643555, 11.97631549835205, 11.837594985961914, 11.930075645446777, 12.25376033782959, 11.791354179382324, 12.438721656799316, 13.409774780273438, 12.623684883117676, 12.392481803894043, 12.484963417053223, 12.11503791809082, 11.560151100158691, 11.190225601196289, 10.404135704040527, 10.63533878326416, 11.513910293579102, 11.745113372802734, 11.698872566223145, 11.883834838867188, 11.883834838867188, 11.745113372802734, 11.143985748291016, 10.866541862487793, 11.282707214355469, 11.375188827514648, 11.282707214355469, 10.58909797668457, 10.311655044555664, 10.126691818237305, 11.560151100158691, 10.912782669067383, 10.265414237976074, 10.450376510620117, 10.080451965332031, 10.172932624816895, 10.357894897460938, 10.357894897460938, 9.756767272949219, 9.340601921081543, 9.24812126159668, 9.06315803527832, 8.924436569213867, 8.508271217346191, 8.878195762634277, 8.785715103149414, 8.924436569213867, 7.976504325866699, 7.999624729156494, 7.860902786254883, 7.860902786254883, 7.814661979675293, 7.5372185707092285, 7.398496627807617, 7.860902786254883, 7.490977764129639, 7.768421649932861, 7.768421649932861, 7.398496627807617, 7.259774684906006, 7.259774684906006, 8.138345718383789, 7.953383445739746, 7.398496627807617, 7.028571605682373, 6.982331275939941, 6.936090469360352, 6.982331275939941, 6.704887390136719, 6.88985013961792, 6.381203651428223, 6.0112786293029785, 5.548872470855713, 5.086466312408447, 5.548872470855713, 5.502632141113281, 5.641353607177734, 5.733835220336914, 6.242481708526611, 6.05751895904541, 6.566165447235107, 6.473684310913086, 6.751128196716309, 7.306015491485596, 7.121053218841553, 6.79736852645874, 6.704887390136719, 7.398496627807617, 8.138345718383789, 7.444736957550049, 7.421617031097412, 7.259774684906006, 7.444736957550049, 7.074812412261963, 6.936090469360352, 6.658647060394287, 6.88985013961792, 7.167293548583984, 6.88985013961792, 7.814661979675293, 7.62969970703125, 7.814661979675293, 7.675940036773682, 7.675940036773682, 7.213533878326416, 7.121053218841553, 6.0112786293029785, 5.548872470855713, 5.410150527954102, 5.086466312408447, 5.225188255310059, 5.178947448730469, 5.456391334533691, 5.410150527954102, 5.456391334533691, 5.086466312408447, 4.947744369506836, 4.901504039764404, 5.040225982666016, 4.8552632331848145, 5.040225982666016, 4.8552632331848145, 4.809022903442383, 4.809022903442383, 4.762782096862793, 4.993985652923584, 4.947744369506836, 4.947744369506836, 4.6703009605407715, 4.6703009605407715, 4.901504039764404, 4.901504039764404, 4.947744369506836, 5.040225982666016, 5.086466312408447, 5.363909721374512, 5.456391334533691, 5.502632141113281, 5.31766939163208, 5.178947448730469, 5.271429061889648, 5.456391334533691, 5.5951128005981445, 5.31766939163208, 5.502632141113281, 5.733835220336914, 5.780075550079346, 5.849436283111572, 5.733835220336914, 5.502632141113281, 5.502632141113281, 5.479511260986328, 5.363909721374512, 5.548872470855713, 5.456391334533691, 5.456391334533691, 5.271429061889648, 4.993985652923584, 5.132707118988037, 5.178947448730469, 5.410150527954102, 5.410150527954102, 5.363909721374512, 5.410150527954102, 5.132707118988037, 5.271429061889648, 5.271429061889648, 5.410150527954102, 5.225188255310059, 5.271429061889648, 5.271429061889648, 5.271429061889648, 5.178947448730469, 5.31766939163208, 5.31766939163208, 5.225188255310059, 5.31766939163208, 5.31766939163208, 5.31766939163208, 5.363909721374512, 5.363909721374512, 5.31766939163208, 5.31766939163208, 5.31766939163208, 5.271429061889648, 5.271429061889648, 5.271429061889648, 5.225188255310059, 5.225188255310059, 5.294548988342285, 5.225188255310059, 5.271429061889648, 5.548872470855713, 5.687594413757324, 5.687594413757324, 5.5951128005981445, 5.687594413757324, 5.733835220336914, 5.687594413757324, 6.0112786293029785, 5.918797492980957, 5.872556686401367, 6.0112786293029785, 6.103759288787842, 6.103759288787842, 6.519925117492676, 6.334962368011475, 6.473684310913086, 6.88985013961792, 6.982331275939941, 6.519925117492676, 6.751128196716309, 6.88985013961792, 6.751128196716309, 6.6124067306518555, 6.381203651428223, 6.473684310913086, 6.334962368011475, 6.0112786293029785, 5.826315879821777, 5.826315879821777, 5.687594413757324, 5.5951128005981445, 5.826315879821777, 5.687594413757324, 5.548872470855713, 5.733835220336914, 5.456391334533691, 5.502632141113281, 5.31766939163208, 5.132707118988037, 5.225188255310059, 5.132707118988037, 5.132707118988037, 5.132707118988037, 5.410150527954102, 5.040225982666016, 5.040225982666016, 4.993985652923584, 5.086466312408447, 5.271429061889648, 5.271429061889648, 5.456391334533691, 5.363909721374512, 5.31766939163208, 5.410150527954102, 5.271429061889648, 5.271429061889648, 5.872556686401367, 5.872556686401367, 5.641353607177734, 5.687594413757324, 5.5951128005981445, 5.5951128005981445, 5.548872470855713, 5.548872470855713, 5.548872470855713, 5.548872470855713, 5.641353607177734, 5.456391334533691, 5.687594413757324, 5.918797492980957, 6.05751895904541, 6.05751895904541, 5.733835220336914, 5.733835220336914, 5.826315879821777, 5.780075550079346, 5.733835220336914, 5.687594413757324, 5.733835220336914, 5.872556686401367, 5.826315879821777, 5.687594413757324, 5.641353607177734, 5.5951128005981445, 5.456391334533691, 5.363909721374512, 5.225188255310059, 5.040225982666016, 4.8552632331848145, 5.040225982666016, 5.363909721374512, 5.294548988342285, 5.178947448730469, 5.132707118988037, 5.225188255310059, 5.225188255310059, 5.31766939163208, 5.363909721374512, 5.456391334533691, 5.363909721374512, 5.31766939163208, 5.410150527954102, 5.410150527954102, 5.363909721374512, 5.363909721374512, 5.363909721374512, 5.225188255310059, 5.271429061889648, 5.178947448730469, 5.225188255310059, 5.271429061889648, 5.31766939163208, 5.363909721374512, 5.178947448730469, 5.132707118988037, 5.178947448730469, 5.31766939163208, 5.410150527954102, 5.31766939163208, 5.502632141113281, 5.31766939163208, 5.225188255310059, 5.225188255310059, 5.132707118988037, 5.132707118988037, 5.017105579376221, 5.086466312408447, 5.225188255310059, 4.993985652923584, 5.456391334533691, 5.271429061889648, 5.31766939163208, 5.271429061889648, 5.225188255310059, 5.548872470855713, 7.213533878326416, 7.5372185707092285, 7.5372185707092285, 7.306015491485596, 7.398496627807617, 7.306015491485596, 7.167293548583984, 7.028571605682373, 6.936090469360352, 6.79736852645874, 6.658647060394287, 6.704887390136719, 6.751128196716309, 7.259774684906006, 7.259774684906006, 7.259774684906006, 7.306015491485596, 7.074812412261963, 6.658647060394287, 7.167293548583984, 6.936090469360352, 7.121053218841553, 7.167293548583984, 6.88985013961792, 6.566165447235107, 6.473684310913086, 6.566165447235107, 6.704887390136719, 6.658647060394287, 6.79736852645874, 6.79736852645874, 6.751128196716309, 6.704887390136719, 6.658647060394287, 6.6124067306518555, 6.658647060394287, 6.79736852645874, 6.566165447235107, 6.6124067306518555, 6.473684310913086, 6.381203651428223, 6.427443981170654, 6.519925117492676, 6.473684310913086, 6.519925117492676, 6.473684310913086, 6.6124067306518555, 6.473684310913086, 12.022557258605957, 12.022557258605957, 11.606391906738281, 11.837594985961914, 11.328948020935059, 11.560151100158691, 11.467670440673828, 11.560151100158691, 11.560151100158691, 11.560151100158691, 11.328948020935059, 11.606391906738281, 11.143985748291016, 11.282707214355469, 11.375188827514648, 11.421428680419922, 11.513910293579102, 11.467670440673828, 11.282707214355469, 11.467670440673828, 11.652631759643555, 11.652631759643555, 11.883834838867188, 11.467670440673828, 11.421428680419922, 11.467670440673828, 11.560151100158691, 11.560151100158691, 11.883834838867188, 12.50808334350586, 12.947368621826172, 13.132330894470215, 13.363533973693848, 13.039850234985352, 12.716166496276855, 12.854887962341309, 12.831768035888672, 13.086091041564941, 13.086091041564941, 13.224813461303711, 13.224813461303711, 13.409774780273438, 13.872180938720703, 13.687219619750977, 13.59473705291748, 13.479135513305664, 13.224813461303711, 13.086091041564941, 12.993610382080078, 13.363533973693848, 13.363533973693848, 13.271053314208984, 13.271053314208984, 13.224813461303711, 13.178571701049805, 13.132330894470215, 13.086091041564941, 13.132330894470215, 12.993610382080078, 13.039850234985352, 12.947368621826172, 12.993610382080078, 13.086091041564941, 13.317294120788574, 12.484963417053223, 12.022557258605957, 12.30000114440918, 12.068798065185547, 11.837594985961914, 11.606391906738281, 11.97631549835205, 12.11503791809082, 12.022557258605957, 11.883834838867188, 12.207518577575684, 11.930075645446777, 11.698872566223145, 11.791354179382324, 11.236467361450195, 11.051504135131836, 10.866541862487793, 10.820301055908203, 10.68157958984375, 11.236467361450195, 11.282707214355469, 11.282707214355469, 10.912782669067383, 11.143985748291016, 11.143985748291016, 11.560151100158691, 11.467670440673828, 11.421428680419922, 11.282707214355469, 11.005264282226562, 11.097744941711426, 11.143985748291016, 11.375188827514648, 11.375188827514648, 11.328948020935059, 11.375188827514648, 11.375188827514648, 11.560151100158691, 11.143985748291016, 11.143985748291016, 11.097744941711426, 11.005264282226562, 10.727819442749023, 11.375188827514648, 11.698872566223145, 11.791354179382324, 11.328948020935059, 11.560151100158691, 12.346240997314453, 12.392481803894043, 12.346240997314453, 12.346240997314453, 12.66992473602295, 12.346240997314453, 12.716166496276855, 12.184399604797363, 12.346240997314453, 12.11503791809082, 12.16127872467041, 12.068798065185547, 12.484963417053223, 12.30000114440918, 12.930000305175781, 14.050000190734863, 14.225000381469727], "d": ["2024-03-28", "2024-04-01", "2024-04-02", "2024-04-03", "2024-04-04", "2024-04-05", "2024-04-08", "2024-04-09", "2024-04-10", "2024-04-11", "2024-04-12", "2024-04-15", "2024-04-16", "2024-04-17", "2024-04-18", "2024-04-19", "2024-04-22", "2024-04-23", "2024-04-24", "2024-04-25", "2024-04-26", "2024-04-29", "2024-04-30", "2024-05-01", "2024-05-02", "2024-05-03", "2024-05-06", "2024-05-07", "2024-05-08", "2024-05-09", "2024-05-10", "2024-05-13", "2024-05-14", "2024-05-15", "2024-05-16", "2024-05-17", "2024-05-20", "2024-05-21", "2024-05-22", "2024-05-23", "2024-05-24", "2024-05-28", "2024-05-29", "2024-05-30", "2024-05-31", "2024-06-03", "2024-06-04", "2024-06-05", "2024-06-06", "2024-06-07", "2024-06-10", "2024-06-11", "2024-06-12", "2024-06-13", "2024-06-14", "2024-06-17", "2024-06-18", "2024-06-20", "2024-06-21", "2024-06-24", "2024-06-25", "2024-06-26", "2024-06-27", "2024-06-28", "2024-07-01", "2024-07-02", "2024-07-03", "2024-07-05", "2024-07-08", "2024-07-09", "2024-07-10", "2024-07-11", "2024-07-12", "2024-07-15", "2024-07-16", "2024-07-17", "2024-07-18", "2024-07-19", "2024-07-22", "2024-07-23", "2024-07-24", "2024-07-25", "2024-07-26", "2024-07-29", "2024-07-30", "2024-07-31", "2024-08-01", "2024-08-02", "2024-08-05", "2024-08-06", "2024-08-07", "2024-08-08", "2024-08-09", "2024-08-12", "2024-08-13", "2024-08-14", "2024-08-15", "2024-08-16", "2024-08-19", "2024-08-20", "2024-08-21", "2024-08-22", "2024-08-23", "2024-08-26", "2024-08-27", "2024-08-28", "2024-08-29", "2024-08-30", "2024-09-03", "2024-09-04", "2024-09-05", "2024-09-06", "2024-09-09", "2024-09-10", "2024-09-11", "2024-09-12", "2024-09-13", "2024-09-16", "2024-09-17", "2024-09-18", "2024-09-19", "2024-09-20", "2024-09-23", "2024-09-24", "2024-09-25", "2024-09-26", "2024-09-27", "2024-09-30", "2024-10-01", "2024-10-02", "2024-10-03", "2024-10-04", "2024-10-07", "2024-10-08", "2024-10-09", "2024-10-10", "2024-10-11", "2024-10-14", "2024-10-15", "2024-10-16", "2024-10-17", "2024-10-18", "2024-10-21", "2024-10-22", "2024-10-23", "2024-10-24", "2024-10-25", "2024-10-28", "2024-10-29", "2024-10-30", "2024-10-31", "2024-11-01", "2024-11-04", "2024-11-05", "2024-11-06", "2024-11-07", "2024-11-08", "2024-11-11", "2024-11-12", "2024-11-13", "2024-11-14", "2024-11-15", "2024-11-18", "2024-11-19", "2024-11-20", "2024-11-21", "2024-11-22", "2024-11-25", "2024-11-26", "2024-11-27", "2024-11-29", "2024-12-02", "2024-12-03", "2024-12-04", "2024-12-05", "2024-12-06", "2024-12-09", "2024-12-10", "2024-12-11", "2024-12-12", "2024-12-13", "2024-12-16", "2024-12-17", "2024-12-18", "2024-12-19", "2024-12-20", "2024-12-23", "2024-12-24", "2024-12-26", "2024-12-27", "2024-12-30", "2024-12-31", "2025-01-02", "2025-01-03", "2025-01-06", "2025-01-07", "2025-01-08", "2025-01-10", "2025-01-13", "2025-01-14", "2025-01-15", "2025-01-16", "2025-01-17", "2025-01-21", "2025-01-22", "2025-01-23", "2025-01-24", "2025-01-27", "2025-01-28", "2025-01-29", "2025-01-30", "2025-01-31", "2025-02-03", "2025-02-04", "2025-02-05", "2025-02-06", "2025-02-07", "2025-02-10", "2025-02-11", "2025-02-12", "2025-02-13", "2025-02-14", "2025-02-18", "2025-02-19", "2025-02-20", "2025-02-21", "2025-02-24", "2025-02-25", "2025-02-26", "2025-02-27", "2025-02-28", "2025-03-03", "2025-03-04", "2025-03-05", "2025-03-06", "2025-03-07", "2025-03-10", "2025-03-11", "2025-03-12", "2025-03-13", "2025-03-14", "2025-03-17", "2025-03-18", "2025-03-19", "2025-03-20", "2025-03-21", "2025-03-24", "2025-03-25", "2025-03-26", "2025-03-27", "2025-03-28", "2025-03-31", "2025-04-01", "2025-04-02", "2025-04-03", "2025-04-04", "2025-04-07", "2025-04-08", "2025-04-09", "2025-04-10", "2025-04-11", "2025-04-14", "2025-04-15", "2025-04-16", "2025-04-17", "2025-04-21", "2025-04-22", "2025-04-23", "2025-04-24", "2025-04-25", "2025-04-28", "2025-04-29", "2025-04-30", "2025-05-01", "2025-05-02", "2025-05-05", "2025-05-06", "2025-05-07", "2025-05-08", "2025-05-09", "2025-05-12", "2025-05-13", "2025-05-14", "2025-05-15", "2025-05-16", "2025-05-19", "2025-05-20", "2025-05-21", "2025-05-22", "2025-05-23", "2025-05-27", "2025-05-28", "2025-05-29", "2025-05-30", "2025-06-02", "2025-06-03", "2025-06-04", "2025-06-05", "2025-06-06", "2025-06-09", "2025-06-10", "2025-06-11", "2025-06-12", "2025-06-13", "2025-06-16", "2025-06-17", "2025-06-18", "2025-06-20", "2025-06-23", "2025-06-24", "2025-06-25", "2025-06-26", "2025-06-27", "2025-06-30", "2025-07-01", "2025-07-02", "2025-07-03", "2025-07-07", "2025-07-08", "2025-07-09", "2025-07-10", "2025-07-11", "2025-07-14", "2025-07-15", "2025-07-16", "2025-07-17", "2025-07-18", "2025-07-21", "2025-07-22", "2025-07-23", "2025-07-24", "2025-07-25", "2025-07-28", "2025-07-29", "2025-07-30", "2025-07-31", "2025-08-01", "2025-08-04", "2025-08-05", "2025-08-06", "2025-08-07", "2025-08-08", "2025-08-11", "2025-08-12", "2025-08-13", "2025-08-14", "2025-08-15", "2025-08-18", "2025-08-19", "2025-08-20", "2025-08-21", "2025-08-22", "2025-08-25", "2025-08-26", "2025-08-27", "2025-08-28", "2025-08-29", "2025-09-02", "2025-09-03", "2025-09-04", "2025-09-05", "2025-09-08", "2025-09-09", "2025-09-10", "2025-09-11", "2025-09-12", "2025-09-15", "2025-09-16", "2025-09-17", "2025-09-18", "2025-09-19", "2025-09-22", "2025-09-23", "2025-09-24", "2025-09-25", "2025-09-26", "2025-09-29", "2025-09-30", "2025-10-01", "2025-10-02", "2025-10-03", "2025-10-06", "2025-10-07", "2025-10-08", "2025-10-09", "2025-10-10", "2025-10-13", "2025-10-14", "2025-10-15", "2025-10-16", "2025-10-17", "2025-10-20", "2025-10-21", "2025-10-22", "2025-10-23", "2025-10-24", "2025-10-27", "2025-10-28", "2025-10-29", "2025-10-30", "2025-10-31", "2025-11-03", "2025-11-04", "2025-11-05", "2025-11-06", "2025-11-07", "2025-11-10", "2025-11-11", "2025-11-12", "2025-11-13", "2025-11-14", "2025-11-17", "2025-11-18", "2025-11-19", "2025-11-20", "2025-11-21", "2025-11-24", "2025-11-25", "2025-11-26", "2025-11-28", "2025-12-01", "2025-12-02", "2025-12-03", "2025-12-04", "2025-12-05", "2025-12-08", "2025-12-09", "2025-12-10", "2025-12-11", "2025-12-12", "2025-12-15", "2025-12-16", "2025-12-17", "2025-12-18", "2025-12-19", "2025-12-22", "2025-12-23", "2025-12-24", "2025-12-26", "2025-12-29", "2025-12-30", "2025-12-31", "2026-01-02", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08", "2026-01-09", "2026-01-12", "2026-01-13", "2026-01-14", "2026-01-15", "2026-01-16", "2026-01-20", "2026-01-21", "2026-01-22", "2026-01-23", "2026-01-26", "2026-01-27", "2026-01-28", "2026-01-29", "2026-01-30", "2026-02-02", "2026-02-03", "2026-02-04", "2026-02-05", "2026-02-06", "2026-02-09", "2026-02-10", "2026-02-11", "2026-02-12", "2026-02-13", "2026-02-17", "2026-02-18", "2026-02-19", "2026-02-20", "2026-02-23", "2026-02-24", "2026-02-25", "2026-02-26", "2026-02-27", "2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13", "2026-03-16", "2026-03-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-23", "2026-03-24", "2026-03-25", "2026-03-26", "2026-03-27", "2026-03-30", "2026-03-31", "2026-04-01", "2026-04-02", "2026-04-06", "2026-04-07", "2026-04-08", "2026-04-09", "2026-04-10", "2026-04-13", "2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"], "v": [58473.0, 19897.0, 4413.0, 13240.0, 15793.0, 8040.0, 9680.0, 8830.0, 5497.0, 5213.0, 2137.0, 3720.0, 3880.0, 4130.0, 5043.0, 5343.0, 6137.0, 3723.0, 5290.0, 5163.0, 3193.0, 3020.0, 3657.0, 3517.0, 5000.0, 3603.0, 2850.0, 2637.0, 1703.0, 3190.0, 1867.0, 2663.0, 2560.0, 3663.0, 1673.0, 3083.0, 7313.0, 2910.0, 2063.0, 4127.0, 10540.0, 3910.0, 1943.0, 1370.0, 1130.0, 1307.0, 1283.0, 1487.0, 847.0, 1397.0, 1400.0, 530.0, 5153.0, 1930.0, 5937.0, 2267.0, 11317.0, 8693.0, 8557.0, 4270.0, 10587.0, 3770.0, 4550.0, 27090.0, 2730.0, 1580.0, 1093.0, 1080.0, 1560.0, 1430.0, 1233.0, 2703.0, 1327.0, 1560.0, 1497.0, 2367.0, 1750.0, 2327.0, 2273.0, 2957.0, 9453.0, 2270.0, 3477.0, 943.0, 2327.0, 2043.0, 5500.0, 2043.0, 1200.0, 13427.0, 3640.0, 593.0, 720.0, 973.0, 1470.0, 1110.0, 1120.0, 630.0, 1067.0, 1393.0, 757.0, 6970.0, 4337.0, 2417.0, 820.0, 720.0, 1327.0, 1500.0, 783.0, 803.0, 1257.0, 590.0, 590.0, 653.0, 700.0, 943.0, 1097.0, 1683.0, 1777.0, 7083.0, 3513.0, 7923.0, 1723.0, 3237.0, 1137.0, 987.0, 1300.0, 1607.0, 1933.0, 1580.0, 1747.0, 1343.0, 993.0, 1290.0, 800.0, 1313.0, 1543.0, 2700.0, 3170.0, 1937.0, 1713.0, 1750.0, 2423.0, 2060.0, 3060.0, 2830.0, 3390.0, 1990.0, 3863.0, 1237.0, 1413.0, 963.0, 1090.0, 1483.0, 2773.0, 1653.0, 1657.0, 1743.0, 1797.0, 1497.0, 2010.0, 3737.0, 9967.0, 2917.0, 1670.0, 3210.0, 9847.0, 3717.0, 2833.0, 4377.0, 3623.0, 3383.0, 2640.0, 1860.0, 3627.0, 3003.0, 4557.0, 3687.0, 2870.0, 1940.0, 6443.0, 2273.0, 1557.0, 2393.0, 6520.0, 32413.0, 6457.0, 1487.0, 1780.0, 1460.0, 1517.0, 2137.0, 2310.0, 1437.0, 1693.0, 1473.0, 1063.0, 2183.0, 2893.0, 2993.0, 3217.0, 8710.0, 4637.0, 5693.0, 1520.0, 1127.0, 1520.0, 747.0, 800.0, 603.0, 703.0, 2000.0, 730.0, 797.0, 1063.0, 860.0, 1217.0, 863.0, 690.0, 1433.0, 810.0, 1463.0, 2310.0, 2580.0, 1170.0, 10970.0, 1163.0, 2817.0, 2223.0, 2427.0, 2860.0, 4067.0, 4917.0, 7090.0, 2887.0, 3257.0, 8073.0, 4637.0, 1747.0, 2967.0, 1283.0, 1520.0, 1877.0, 770.0, 700.0, 3153.0, 1050.0, 873.0, 4507.0, 2627.0, 793.0, 2013.0, 1790.0, 1330.0, 2280.0, 1797.0, 4107.0, 3250.0, 5317.0, 1830.0, 2913.0, 1367.0, 1987.0, 1263.0, 2153.0, 4823.0, 2570.0, 1723.0, 1087.0, 1313.0, 1067.0, 1777.0, 4387.0, 1773.0, 763.0, 2137.0, 2893.0, 3363.0, 953.0, 1423.0, 1097.0, 730.0, 893.0, 3000.0, 913.0, 1103.0, 750.0, 1427.0, 843.0, 1573.0, 11530.0, 6743.0, 4733.0, 5477.0, 1737.0, 1967.0, 3680.0, 2110.0, 3737.0, 13010.0, 45790.0, 8007.0, 6787.0, 4070.0, 3487.0, 3613.0, 1180.0, 7113.0, 11637.0, 37830.0, 4377.0, 13590.0, 64853.0, 4337.0, 3430.0, 1570.0, 1870.0, 4733.0, 660.0, 6693.0, 5623.0, 3507.0, 2317.0, 3513.0, 5023.0, 1960.0, 1963.0, 1043.0, 2817.0, 4957.0, 5387.0, 7513.0, 3163.0, 3857.0, 3523.0, 843.0, 2367.0, 1523.0, 2487.0, 1260.0, 2803.0, 2223.0, 1010.0, 1807.0, 3017.0, 607.0, 2213.0, 2743.0, 9103.0, 1393.0, 3503.0, 3870.0, 2990.0, 2840.0, 1280.0, 870.0, 597.0, 2037.0, 4997.0, 327.0, 1793.0, 1693.0, 777.0, 3237.0, 3050.0, 3903.0, 2227.0, 1663.0, 967.0, 1047.0, 3880.0, 3193.0, 2900.0, 2147.0, 2390.0, 3563.0, 16750.0, 9187.0, 5453.0, 6993.0, 4650.0, 2360.0, 1570.0, 14180.0, 5300.0, 2307.0, 1930.0, 13060.0, 5857.0, 16857.0, 4303.0, 6670.0, 6487.0, 4857.0, 8880.0, 4227.0, 1070.0, 2880.0, 2837.0, 2540.0, 3817.0, 1910.0, 2133.0, 1610.0, 1427.0, 5987.0, 1483.0, 3130.0, 1477.0, 1030.0, 2660.0, 3043.0, 4480.0, 3023.0, 1383.0, 6047.0, 3700.0, 3880.0, 44940.0, 2993.0, 6057.0, 4410.0, 5007.0, 16773.0, 8957.0, 5720.0, 4340.0, 3683.0, 2413.0, 1530.0, 3493.0, 1003.0, 12240.0, 16797.0, 2957.0, 3103.0, 3327.0, 2343.0, 853.0, 1530.0, 1267.0, 3360.0, 3620.0, 3110.0, 4113.0, 7887.0, 6840.0, 3310.0, 5347.0, 4723.0, 2517.0, 2423.0, 1067.0, 19973.0, 5687.0, 4090.0, 2040.0, 1660.0, 4273.0, 1537.0, 1773.0, 4077.0, 19600.0, 5930.0, 3370.0, 20400.0, 9500.0, 3510.0, 1410.0, 2133.0, 4293.0, 1540.0, 4007.0, 5813.0, 2423.0, 1553.0, 1710.0, 1687.0, 2963.0, 943.0, 3010.0, 1443.0, 2267.0, 363.0, 1807.0, 1713.0, 2553.0, 2580.0, 1613.0, 1100.0, 1430.0, 1917.0, 970.0, 1840.0, 717.0, 4157.0, 2417.0, 1963.0, 1000.0, 1783.0, 5223.0, 4157.0, 5787.0, 2187.0, 8953.0, 10133.0, 1167.0, 1940.0, 3260.0, 3517.0, 6457.0, 202353.0, 19913.0, 8500.0, 11743.0, 6290.0, 2493.0, 6690.0, 3190.0, 4123.0, 2100.0, 4743.0, 2260.0, 2457.0, 2343.0, 933.0, 2850.0, 2827.0, 3863.0, 13323.0, 11087.0, 8730.0, 3960.0, 9430.0, 5263.0, 6573.0, 1670.0, 3340.0, 1320.0, 2427.0, 2643.0, 2730.0, 1557.0, 1510.0, 2390.0, 920.0, 4480.0, 2407.0, 2007.0, 2367.0, 3883.0, 1753.0, 1250.0, 323.0, 767.0, 4703.0, 2167.0, 2673.0, 5710.0, 2183670.0, 82520.0, 29627.0, 7933.0, 10183.0, 23117.0, 10980.0, 4797.0, 12817.0, 3890.0, 4510.0, 4943.0, 13430.0, 10343.0, 10233.0, 4593.0, 4590.0, 3430.0, 3397.0, 3230.0, 9367.0, 12513.0, 6483.0, 4050.0, 4597.0, 2390.0, 3303.0, 3517.0, 10600.0, 12567.0, 17580.0, 9933.0, 31347.0, 14483.0, 9907.0, 8420.0, 5327.0, 3633.0, 4637.0, 4833.0, 3183.0, 7290.0, 5233.0, 3950.0, 1377.0, 5293.0, 1547.0, 2517.0, 3440.0, 4863.0, 2717.0, 2413.0, 667.0, 5577.0, 1627.0, 957.0, 2127.0, 927.0, 773.0, 3407.0, 3073.0, 11547.0, 4457.0, 1007.0, 5670.0, 18343.0, 8513.0, 4740.0, 1733.0, 6937.0, 5460.0, 5217.0, 1837.0, 2173.0, 3897.0, 11140.0, 5560.0, 2017.0, 15440.0, 4327.0, 6067.0, 23707.0, 7323.0, 2813.0, 2143.0, 3803.0, 1163.0, 1970.0, 3037.0, 8200.0, 1917.0, 1567.0, 3040.0, 1870.0, 4630.0, 2370.0, 3133.0, 1000.0, 3973.0, 360.0, 1120.0, 5217.0, 4567.0, 3533.0, 5097.0, 4380.0, 4930.0, 4420.0, 3767.0, 2500.0, 637.0, 2413.0, 20797.0, 5267.0, 3193.0, 2493.0, 20950.0, 2153.0, 9280.0, 6050.0, 4800.0, 4603.0, 3137.0, 2113.0, 4523.0, 11847.0, 1469863.0, 176400.0, 150588.0]}, "quarterly": [{"n": -170146000.0, "o": -170146000.0, "p": "2026 Q2", "r": null}]}</script>
+<script src="../static/charts.js" defer></script>
+</body>
+</html>
